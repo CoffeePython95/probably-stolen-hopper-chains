@@ -3,11 +3,11 @@
   <ID>hopper_chains</ID>
   <Name>Hopper Chains</Name>
   <Author>PtrkPtrk</Author>
-  <ModVersion>0.1.0</ModVersion>
+  <ModVersion>0.1.1</ModVersion>
   <Description>Makes chains of hoppers work. When an intake hopper delivers items into a container, linked intake hoppers in that container run too, so items continue through the whole chain. Respects filters, keep amounts and run order, with loop protection.</Description>
 
   <GameVersions>
-    <Version>0.46D</Version>
+    <Version>1.0.1.5</Version>
   </GameVersions>
 
   <Prerequisites />
